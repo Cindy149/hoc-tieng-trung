@@ -1,0 +1,16 @@
+{
+  "name": "Học tiếng Trung",
+  "short_name": "学中文",
+  "description": "Học tiếng Trung từ số 0: phát âm, từ vựng HSK 1–2, hội thoại, tập viết chữ Hán.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#cf2a1f",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
